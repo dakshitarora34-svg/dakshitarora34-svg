@@ -3,7 +3,7 @@
 </div>
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/dakshitarora29?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app&original_referer=)
-![border-seperator](assets/borderseparator.gif)	
+
 
 ## About Dakshit
 <p style="font-size:7px;">
