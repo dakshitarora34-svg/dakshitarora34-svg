@@ -84,12 +84,3 @@ I'm a Computer Science & Engineering (AI & ML) undergraduate focused on building
 - ✍️ **1st Prize — Creative Writing:** University Yuva Fest, Amritsar Group of Colleges.
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Dakshit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dakshitarora34-svg&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dakshitarora34-svg&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
